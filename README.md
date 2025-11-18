@@ -1,6 +1,7 @@
 # Jarkom-Modul-4-2025-K53
 
 | **Nama** | **NRP** |
+| :--- | :--- |
 | **Raynard Carlent** | 5027241109 |
 | **M Alfaeran A. R.** | 5027241115 |
 
